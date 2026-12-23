@@ -4,7 +4,7 @@
 
 # iytm
 
-### The unofficial YouTube Music app for Windows.<br>5 MB on disk, 50 MB in memory, 100% iyi.
+### The unofficial YouTube Music app for Windows and the Mac.<br>5 MB on disk, 50 MB in memory, 100% iyi.
 
 **No Google sign-in, no account. Your likes, playlists and history stay on your PC.**
 
@@ -13,6 +13,8 @@ One exe with no browser inside, written in [iyi](https://iyi.dev), which is also
 <a href="https://github.com/sdogruyol/iytm/releases/latest/download/iytm.exe"><img src="assets/get.svg" width="330" alt="Download iytm.exe for Windows"></a>
 
 <sub>For 64-bit Windows 10 and 11. Windows warns you the first time: <a href="#install">what to click</a></sub>
+
+<sub>**On a Mac:** <a href="https://github.com/sdogruyol/iytm/releases/latest/download/iytm-mac.zip">download iytm-mac.zip</a>, for macOS 12 or later on Apple silicon, and <a href="#on-a-mac">open it like this</a></sub>
 
 [Install](#install) · [Your data](#no-sign-in-and-your-data-stays-on-your-pc) · [Features](#features) · [Keys](#keys) · [Unofficial](#unofficial)
 
@@ -74,6 +76,16 @@ once more, as the exe is a new one.
 `%LOCALAPPDATA%\iytm` (covers). Playlists you exported are in `Music\iytm`.
 
 </details>
+
+### On a Mac
+
+1. **[Download iytm-mac.zip](https://github.com/sdogruyol/iytm/releases/latest/download/iytm-mac.zip)**, open it, and drag **iytm** into Applications.
+2. **Open it.** macOS says that it cannot check the app: click **Done**.
+3. **Allow it once:** in **System Settings**, **Privacy & Security**, at the bottom, click **Open Anyway**.
+
+macOS says this for apps not notarized by Apple, which iytm is not. It needs a Mac with Apple silicon.
+Your library is `~/Library/Application Support/iytm/library.json`, the covers are in
+`~/Library/Caches/iytm`. To uninstall, delete the app and those two folders.
 
 ## No sign-in, and your data stays on your PC
 
@@ -162,6 +174,13 @@ is gone while an app fills the screen.
   cover that is playing.
 - **English and Turkish,** switched on the spot.
 
+### 🍎 At home on a Mac
+
+- **Now Playing,** in Control Centre and on the lock screen, has the cover, the buttons and a bar you can
+  drag. The media keys and your headphones' buttons work from any app.
+- **Light and dark** follow the Mac, the island lies on every desktop, and shelves move with two fingers.
+- **One app.** All that iytm does on Windows, it does here.
+
 ### 📊 Your listening, on your disk
 
 - **Your last seven days:** how many minutes you listened, and when, hour by hour.
@@ -197,6 +216,8 @@ is gone while an app fills the screen.
 | `Ctrl` `F` | to the search box |
 | `Ctrl` `Enter` | play the selected song |
 
+On a Mac it is `⌘` in place of `Ctrl`, and `⇧` `⌘` `M` to mute, as `⌘` `M` minimises.
+
 A right click on a song has the rest: play it next, start its radio, go to its artist or album, copy
 its link.
 
@@ -231,7 +252,8 @@ do, please [open an issue](https://github.com/sdogruyol/iytm/issues) and say how
 
 ## Development
 
-You need [iyi](https://iyi.dev) 0.22.0 and the Visual C++ build tools.
+You need [iyi](https://iyi.dev) 0.22.0 and the Visual C++ build tools, or Xcode's command line tools on
+a Mac.
 
 ```powershell
 iyi run iytm.iyi
