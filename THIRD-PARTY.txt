@@ -6,7 +6,9 @@ kilim, the window and its widgets
   Copyright 2026 Tuntii
   Apache License 2.0; the text is the one in LICENSE
 
-Noto Sans Regular, the font, which comes with kilim
+Kilim Sans, the font, which comes with kilim; its Greek, Cyrillic and symbols
+are Noto Sans's
+  https://github.com/Tuntii/kilim
   https://github.com/notofonts/latin-greek-cyrillic
   SIL Open Font License 1.1; below
 
@@ -21,9 +23,10 @@ iyi's standard library
   under the MIT licence; below
 
 ==============================================================================
-Noto Sans
+Kilim Sans and Noto Sans
 ==============================================================================
 
+Copyright 2026 The kilim authors (https://github.com/Tuntii/kilim)
 Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
