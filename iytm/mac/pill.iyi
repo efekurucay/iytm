@@ -62,7 +62,7 @@ end
 # Puts *win*, a hidden kilim window, into such a panel.
 pub def make_panel(win : Kilim::Window::Window) : Nil
   frame = send(cls("NSPanel"), "alloc")
-  panel = send_rect_3(frame, "initWithContentRect:styleMask:backing:defer:", cgrect(0.0, 0.0, 10.0, 10.0), PANEL_STYLE, BACKING_BUFFERED, false)
+  panel = send_rect_3(frame, "initWithContentRect:styleMask:backing:defer:", cgrect(0.0, 0.0, 10.0, 10.0), PANEL_STYLE, BACKING_BUFFERED, 0_u64)
   mac_fatal("no panel for the island") if panel.address == 0
   send_bool(panel, "setReleasedWhenClosed:", false)
   send_bool(panel, "setOpaque:", false)
